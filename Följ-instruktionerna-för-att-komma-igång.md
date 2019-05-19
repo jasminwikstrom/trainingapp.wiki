@@ -10,7 +10,7 @@
 
 1. Behåll webbläsaren uppe och fortsätt vara inloggad. Välj "fler verktyg" och  " verktyg för programmerar" (Chrome).
 
-2. Plocka ut sessionsid under "network" --> "welcome" --> "Request headers" --> "cookie", det ska se ut på följande vis: JSESSIONID=1399113F80DB2818F672943A1DA7CB6C
+2. Plocka ut sessionsid under "network" --> "welcome" --> "Request headers" --> "cookie", det ska se ut på följande vis: JSESSIONID=1399113F80DB281F6122943A1DA9CB6G
 
 3. Öppna din valda REST-klient och ange följande för att **lägga till en övning**:
 URL: http://54.198.161.112:8080/exercises/
