@@ -14,6 +14,7 @@
 
 3. Öppna din valda REST-klient och ange följande för att **lägga till en övning**:
 POST
+
 URL: http://54.198.161.112:8080/exercises/
 Headers: 
 Accept application/json
@@ -30,6 +31,7 @@ Ange följande data alternativ liknande data:
 
 **Lägg till en ny aktivitet för en övning/maskin**
 POST
+
 URL:  http://54.198.161.112:8080/exercises/{id}/exerciseactivities
 _Tänk på att plocka med id från maskin/övning du lagt till_
 Headers: 
@@ -46,6 +48,7 @@ Ange följande data alternativ liknande data:
 
 **Hämta all aktivitet på viss övning/maskin**
 GET
+
 URL:   http://54.198.161.112:8080/exercises/{id}/
 _Tänk på att plocka med id från maskin/övning du lagt till_
 Headers: 
@@ -56,6 +59,7 @@ Cookie: klistra in sessionsid för att hämta aktiv session för inloggad user
 
 **Hämta din progress för en övning/maskin för önskad period**
 GET
+
 URL:    http://54.198.161.112:8080/exercises/{id}/progress
 _Tänk på att plocka med id från maskin/övning du lagt till_
 Headers: 
@@ -71,6 +75,7 @@ Body:
 
 **Hämta ditt medelvärde för en övning/maskin för önskad period**
 GET
+
 URL:    http://54.198.161.112:8080/exercises/{id}/average
 _Tänk på att plocka med id från maskin/övning du lagt till_
 Headers: 
