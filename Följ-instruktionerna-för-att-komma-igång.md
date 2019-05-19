@@ -13,6 +13,7 @@
 2. Plocka ut sessionsid under "network" --> "welcome" --> "Request headers" --> "cookie", det ska se ut på följande vis: JSESSIONID=1399113F80DB281F6122943A1DA9CB6G
 
 3. Öppna din valda REST-klient och ange följande för att **lägga till en övning**:
+POST
 URL: http://54.198.161.112:8080/exercises/
 Headers: 
 Accept application/json
@@ -28,6 +29,7 @@ Ange följande data alternativ liknande data:
 }`
 
 **Lägg till en ny aktivitet för en övning/maskin**
+POST
 URL:  http://54.198.161.112:8080/exercises/{id}/exerciseactivities
 _Tänk på att plocka med id från maskin/övning du lagt till_
 Headers: 
@@ -38,8 +40,46 @@ Body:
 Ange följande data alternativ liknande data:
 
 `{
-
 	"weight": 15
+}`
+
+
+**Hämta all aktivitet på viss övning/maskin**
+GET
+URL:   http://54.198.161.112:8080/exercises/{id}/
+_Tänk på att plocka med id från maskin/övning du lagt till_
+Headers: 
+Accept application/json
+Content-Type: application/json
+Cookie: klistra in sessionsid för att hämta aktiv session för inloggad user
+
+
+**Hämta din progress för en övning/maskin för önskad period**
+GET
+URL:    http://54.198.161.112:8080/exercises/{id}/progress
+_Tänk på att plocka med id från maskin/övning du lagt till_
+Headers: 
+Accept application/json
+Content-Type: application/json
+Cookie: klistra in sessionsid för att hämta aktiv session för inloggad user
+Body:
+`{
+	"from": "2019-05-03 17:17",
+	"to": "2019-06-06 17:17"
+}`
+
+**Hämta ditt medelvärde för en övning/maskin för önskad period**
+GET
+URL:    http://54.198.161.112:8080/exercises/{id}/average
+_Tänk på att plocka med id från maskin/övning du lagt till_
+Headers: 
+Accept application/json
+Content-Type: application/json
+Cookie: klistra in sessionsid för att hämta aktiv session för inloggad user
+Body:
+`{
+	"from": "2019-05-03 17:17",
+	"to": "2019-06-06 17:17"
 }`
 
 
