@@ -63,6 +63,7 @@ Accept application/json
 Content-Type: application/json
 Cookie: klistra in sessionsid för att hämta aktiv session för inloggad user
 Body:
+
 `{
 	"from": "2019-05-03 17:17",
 	"to": "2019-06-06 17:17"
@@ -77,6 +78,7 @@ Accept application/json
 Content-Type: application/json
 Cookie: klistra in sessionsid för att hämta aktiv session för inloggad user
 Body:
+
 `{
 	"from": "2019-05-03 17:17",
 	"to": "2019-06-06 17:17"
