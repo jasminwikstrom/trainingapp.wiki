@@ -20,8 +20,8 @@ Content-Type: application/json
 Cookie: klistra in sessionsid för att hämta aktiv session för inloggad user
 Body:
 Ange följande data alternativ liknande data:
+
 `{
-    
     "name": "Militärpress",
     "description": "Shoulders and triceps",
     "muscleGroup": "UPPER_BODY"
