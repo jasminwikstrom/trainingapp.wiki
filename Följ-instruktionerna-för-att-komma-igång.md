@@ -1,93 +1,31 @@
-Observera att URL kommer att förändras inför redovisningstillfälle då allt kommer att köras via molnet. Detta publiceras närmare redovisningen då vissa funktioner kostar hos aws.
+# Första gången du kör applikationen
+1. Öppna din webbläsare och ange URL: http://54.198.161.112:8080/login
 
-Skapa en user:
-URL:localhost:8080/weight
-Headers:
+2. Skapa ett konto/användare genom att trycka på "Create an account", fyll i username och password.
+
+3. När du skapat på kontot loggas du automatiskt in. 
+
+
+# Registrera övningar och aktiviteter i applikationen
+
+1. Behåll webbläsaren uppe och fortsätt vara inloggad. Välj "fler verktyg" och  " verktyg för programmerar" (Chrome).
+
+2. Plocka ut sessionsid under "network" --> "welcome" --> "Request headers" --> "cookie", det ska se ut på följande vis: JSESSIONID=1399113F80DB2818F672943A1DA7CB6C
+
+3. Öppna din valda REST-klient och ange följande för att lägga till en övning:
+URL: http://54.198.161.112:8080/exercises/
+Headers: 
 Accept application/json
-Content-Type application/json
-
-POST
+Content-Type: application/json
+Cookie: klistra in sessionsid för att hämta aktiv session för inloggad user
 Body:
-    {
-        
-        "name": "Jasmin",
-        "username": "jaw89",
-        "goals": "stronger"
-        
-    }
-
-
-Lägg till en exercise:
-URL:localhost:8080/exercises/
-Headers:
-Accept application/json
-Content-Type application/json
-
-POST
-Body:
-    {
-        
-        "name": "Legpress",
-        "muscleGroup": "LOWER_BODY",
-        "userId": "1"
-        
-    }
-
-Lägg till en activity:
-URL:localhost:8080/exercises/3/exerciseactivities
-Headers:
-Accept application/json
-Content-Type application/json
-
-POST
-Body:
-{
-	
-	"weight": 90
-	
-}
-
-Lägg till vikten på en user:
-URL:localhost:8080/weight/1/weighttrack
-Headers:
-Accept application/json
-Content-Type application/json
-
-POST
-Body:
-    {
-        
-        "weight": "85"
-        
-        
-    } 
-
-Hämta progress:
-URL:localhost:8080/exercises/3/progress
-Headers:
-Accept application/json
-Content-Type application/json
-
-GET
-Body:
-{
-	"from": "2019-05-03 17:17",
-	"to": "2019-06-06 17:17"
-}
-
-Hämta average:
-URL:localhost:8080/exercises/3/average
-Headers:
-Accept application/json
-Content-Type application/json
-
-GET
-Body:
-{
-	"from": "2019-05-03 17:17",
-	"to": "2019-06-06 17:17"
-}
-
+Ange följande data alternativ liknande data:
+`{
+    
+    "name": "Militärpress",
+    "description": "Shoulders and triceps",
+    "muscleGroup": "UPPER_BODY"
+}`
 
 
 
