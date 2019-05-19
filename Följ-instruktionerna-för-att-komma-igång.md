@@ -12,10 +12,12 @@
 
 2. Plocka ut sessionsid under "network" --> "welcome" --> "Request headers" --> "cookie", det ska se ut på följande vis: JSESSIONID=1399113F80DB281F6122943A1DA9CB6G
 
-3. Öppna din valda REST-klient och ange följande för att **lägga till en övning**:
+3. Öppna din valda REST-klient och ange följande för att
+ **lägga till en övning**:
 POST
 
 URL: http://54.198.161.112:8080/exercises/
+
 Headers: 
 Accept application/json
 Content-Type: application/json
@@ -34,6 +36,7 @@ POST
 
 URL:  http://54.198.161.112:8080/exercises/{id}/exerciseactivities
 _Tänk på att plocka med id från maskin/övning du lagt till_
+
 Headers: 
 Accept application/json
 Content-Type: application/json
@@ -51,6 +54,7 @@ GET
 
 URL:   http://54.198.161.112:8080/exercises/{id}/
 _Tänk på att plocka med id från maskin/övning du lagt till_
+
 Headers: 
 Accept application/json
 Content-Type: application/json
@@ -78,6 +82,7 @@ GET
 
 URL:    http://54.198.161.112:8080/exercises/{id}/average
 _Tänk på att plocka med id från maskin/övning du lagt till_
+
 Headers: 
 Accept application/json
 Content-Type: application/json
